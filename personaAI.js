@@ -3,7 +3,7 @@ import OpenAI from "openai"
 import {PromptPiyush} from  "./Persona/PiyushPersona.js"
 
 const client = new OpenAI({
-  apiKey: '',
+  apiKey: process.env.API_KEY,
 });
 
 let SYSTEMPROMPT={role:'system',
